@@ -1,0 +1,9 @@
+{
+  "name": "Pink Auto Suraksha GPM",
+  "short_name": "Pink Auto GPM",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff7fa",
+  "theme_color": "#c2185b",
+  "icons": []
+}
